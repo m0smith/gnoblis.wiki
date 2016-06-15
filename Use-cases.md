@@ -4,7 +4,7 @@ A developer wants to create a hello world in java
 
 The output should be
 
-`
+```
 package some.package.name;
 
 public class SomeClassName {
@@ -12,7 +12,7 @@ public class SomeClassName {
       System.out.println ( "Hello World ");
   }
 }
-`
+```
 
 ## simplify symbol naming 
 
