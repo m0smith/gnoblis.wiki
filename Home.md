@@ -4,11 +4,9 @@ Gnoblis is designed to work with minimal keyboard input.  Mobile devices are alw
 
 The primary concepts are: scopes, symbols and expressions.
 
-## Scopes and Symbols
-
+## Scopes
 
 Scopes are blocks that represent lexical scoping.  This can include classes, functions, methods, loops, etc.  In addition, scopes will also represent other nest-like constructs including name spaces, packages, etc.
-
 
 ## Symbols
 
